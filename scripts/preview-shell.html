@@ -1,0 +1,85 @@
+<title>Oaklen Prototype</title>
+<meta name="description" content="Oaklen home and product page prototype at mobile, tablet, laptop and desktop widths">
+<style>
+:root{--bg:#f3f1ed;--panel:#fffefc;--text:#2f2722;--muted:#6d6561;--line:rgba(181,170,159,.65);--on:#2f2722;--on-text:#fffefc}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1d1916;--panel:#2a2420;--text:#f3eee8;--muted:#b3a99f;--line:rgba(181,170,159,.35);--on:#f3eee8;--on-text:#2f2722}}
+:root[data-theme="dark"]{--bg:#1d1916;--panel:#2a2420;--text:#f3eee8;--muted:#b3a99f;--line:rgba(181,170,159,.35);--on:#f3eee8;--on-text:#2f2722}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--text);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+.bar strong{font-size:15px}
+.seg{display:flex;gap:4px;padding:3px;border:1px solid var(--line);border-radius:999px}
+.seg button{border:0;background:none;color:var(--text);font:inherit;padding:6px 12px;border-radius:999px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--on);color:var(--on-text)}
+.info{color:var(--muted);margin-left:auto}
+.info a{color:inherit}
+.stage{flex:1;min-height:0;overflow:auto;display:flex;justify-content:center;padding:16px}
+.frame{flex:none;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transform-origin:top left}
+.frame iframe{display:block;border:0;width:100%;height:100%}
+</style>
+<div class="bar">
+  <strong>Oaklen</strong>
+  <div class="seg" role="group" aria-label="Page">
+    <button data-page="site.html">Home</button>
+    <button data-page="shop.html">Shop all</button>
+    <button data-page="product.html">Product</button>
+    <button data-page="design.html">Design your space</button>
+    <button data-page="journal.html">Journal</button>
+    <button data-page="article.html">Journal story</button>
+    <button data-page="saved.html">Wishlist</button>
+    <button data-page="bag.html">Bag</button>
+    <button data-page="checkout.html">Checkout</button>
+    <button data-page="help.html">Help</button>
+    <button data-page="account.html">My account</button>
+    <button data-page="orders.html">My orders</button>
+    <button data-page="tracking.html">Tracking</button>
+    <button data-page="details.html">Account details</button>
+    <button data-page="emails.html">Manage emails</button>
+    <button data-page="social.html">Social accounts</button>
+    <button data-page="password.html">Change password</button>
+    <button data-page="returns.html">Returns &amp; claims</button>
+    <button data-page="addresses.html">Address book</button>
+    <button data-page="payment.html">Payment methods</button>
+    <button data-page="reviews.html">Reviews</button>
+    <button data-page="wishlist.html">My wishlist</button>
+    <button data-page="account-help.html">Help &amp; FAQ</button>
+    <button data-page="settings.html">Settings</button>
+  </div>
+  <div class="seg" role="group" aria-label="Body font">
+    <button data-font="new">Instrument Sans</button>
+    <button data-font="current">Current body font</button>
+  </div>
+  <div class="seg" role="group" aria-label="Device width">
+    <button data-w="390">Mobile</button>
+    <button data-w="834">Tablet</button>
+    <button data-w="1200">Laptop</button>
+    <button data-w="1920">Desktop</button>
+  </div>
+  <span class="info"><span id="size"></span> &middot; <a id="open" href="site.html" target="_blank" rel="noopener">Open full page</a></span>
+</div>
+<div class="stage" id="stage"><div class="frame" id="frame"><iframe id="site" src="site.html" title="Oaklen site"></iframe></div></div>
+<script>
+const stage=document.getElementById("stage"),frame=document.getElementById("frame"),size=document.getElementById("size"),btns=[...document.querySelectorAll("[data-w]")],pages=[...document.querySelectorAll("[data-page]")],iframe=document.getElementById("site"),open=document.getElementById("open");
+let w=390;try{w=+localStorage.getItem("oaklen-w")||(innerWidth<700?390:1200)}catch(e){w=innerWidth<700?390:1200}
+function fit(){
+  const avail=stage.clientWidth-32,h=stage.clientHeight-32,s=Math.min(1,avail/w);
+  frame.style.width=w+"px";frame.style.height=(h/s)+"px";frame.style.transform=`scale(${s})`;
+  frame.style.marginRight=(w*s-w)+"px";frame.style.marginBottom=(h-h/s)+"px";
+  size.textContent=w+"px"+(s<1?` at ${Math.round(s*100)}%`:"");
+  btns.forEach(b=>b.setAttribute("aria-pressed",+b.dataset.w===w));
+}
+btns.forEach(b=>b.onclick=()=>{w=+b.dataset.w;try{localStorage.setItem("oaklen-w",w)}catch(e){}fit()});
+addEventListener("resize",fit);fit();
+let pg="site.html";try{pg=localStorage.getItem("oaklen-page")||pg}catch(e){}
+function mark(p){pages.forEach(b=>b.setAttribute("aria-pressed",b.dataset.page===p));open.href=p}
+function show(p){pg=p;iframe.src=p;mark(p);try{localStorage.setItem("oaklen-page",p)}catch(e){}}
+pages.forEach(b=>b.onclick=()=>show(b.dataset.page));
+iframe.addEventListener("load",()=>{try{const f=iframe.contentWindow.location.pathname.split("/").pop();if(f){mark(f);try{localStorage.setItem("oaklen-page",f)}catch(e){}}}catch(e){}});
+let fnt="new";try{fnt=localStorage.getItem("oaklen-font")||"new"}catch(e){}
+const fbtns=[...document.querySelectorAll("[data-font]")];
+function applyFont(){fbtns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.font===fnt));try{const d=iframe.contentDocument.documentElement;if(fnt==="current")d.setAttribute("data-font","current");else d.removeAttribute("data-font")}catch(e){}}
+fbtns.forEach(b=>b.onclick=()=>{fnt=b.dataset.font;try{localStorage.setItem("oaklen-font",fnt)}catch(e){}applyFont()});
+iframe.addEventListener("load",applyFont);applyFont();
+show(pg);
+</script>

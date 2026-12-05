@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="79.272" height="81.5708" viewBox="0 0 79.272 81.5708" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Navigation pointer">
+<g id="Ring" filter="url(#filter0_d_0_182)">
+<circle cx="39.636" cy="37.9348" r="28.8281" fill="#E1A95B" fill-opacity="0.26" stroke="white" shape-rendering="crispEdges"/>
+</g>
+<path id="Dot" d="M46.5165 19.878C56.1548 23.6071 60.9452 34.4435 57.2161 44.0818C53.487 53.7201 42.6506 58.5105 33.0123 54.7814C23.374 51.0523 18.5836 40.2159 22.3127 30.5776C26.0418 20.9393 36.8782 16.1489 46.5165 19.878Z" fill="#F7BE42"/>
+<g id="Icons filled" clip-path="url(#clip0_0_182)">
+<path id="fill" d="M28.8297 37.3352C28.1724 36.9107 28.2352 35.9298 28.9414 35.5927L45.3051 27.7803C46.1842 27.3606 47.0835 28.3176 46.6098 29.1689L42.292 36.9293C42.1453 37.193 42.1254 37.5088 42.238 37.7887L45.521 45.9506C45.8851 46.8557 44.8703 47.6931 44.0508 47.1639L28.8297 37.3352Z" fill="#FFFEFC"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_182" x="0" y="2.29881" width="79.272" height="79.272" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="5.15"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.511218 0 0 0 0 0.449773 0 0 0 0 0.404714 0 0 0 0.27 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_182"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_182" result="shape"/>
+</filter>
+<clipPath id="clip0_0_182">
+<rect width="24" height="24" fill="white" transform="translate(24.9738 36.4379) rotate(-41.3344)"/>
+</clipPath>
+</defs>
+</svg>

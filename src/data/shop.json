@@ -1,0 +1,620 @@
+{
+  "title": "Living room",
+  "pieces": 124,
+  "total": 60,
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Rooms",
+      "href": "/#rooms"
+    }
+  ],
+  "sort": [
+    "Featured",
+    "Best match",
+    "Price: low to high",
+    "Price: high to low",
+    "Customer rating",
+    "Name",
+    "Most popular"
+  ],
+  "colors": [
+    {
+      "id": "beige",
+      "label": "Beige",
+      "value": "#FDE29B"
+    },
+    {
+      "id": "purple",
+      "label": "Purple",
+      "value": "#806FDE"
+    },
+    {
+      "id": "green",
+      "label": "Green",
+      "value": "rgb(159 224 110 / 0.23)"
+    },
+    {
+      "id": "amber",
+      "label": "Amber",
+      "value": "#F0AF24"
+    },
+    {
+      "id": "white",
+      "label": "White",
+      "value": "#FFFEFC",
+      "border": "#D29D47"
+    },
+    {
+      "id": "pink",
+      "label": "Pink",
+      "value": "#FD5FE6"
+    }
+  ],
+  "materials": [
+    {
+      "id": "fabric",
+      "label": "Fabric"
+    },
+    {
+      "id": "leather",
+      "label": "Leather"
+    },
+    {
+      "id": "coated",
+      "label": "Coated fabric"
+    },
+    {
+      "id": "velvet",
+      "label": "Velvet"
+    }
+  ],
+  "availability": [
+    {
+      "id": "inStock",
+      "label": "In stock"
+    },
+    {
+      "id": "online",
+      "label": "Buyable online"
+    }
+  ],
+  "price": {
+    "min": 0,
+    "max": 1000,
+    "step": 50
+  },
+  "sizes": [
+    {
+      "id": "width",
+      "label": "Width",
+      "ranges": [
+        [
+          0,
+          99
+        ],
+        [
+          100,
+          199
+        ],
+        [
+          200,
+          299
+        ]
+      ]
+    },
+    {
+      "id": "height",
+      "label": "Height",
+      "ranges": [
+        [
+          0,
+          59
+        ],
+        [
+          60,
+          64
+        ],
+        [
+          65,
+          69
+        ]
+      ]
+    },
+    {
+      "id": "depth",
+      "label": "Depth",
+      "ranges": [
+        [
+          0,
+          69
+        ],
+        [
+          70,
+          84
+        ],
+        [
+          85,
+          99
+        ]
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "linen-retreat-sofa",
+      "name": "Linen Retreat Sofa",
+      "category": "sofas",
+      "price": 800,
+      "rating": 5,
+      "reviews": 12,
+      "swatches": [
+        "#CFBCA7BD",
+        "#D59E5045",
+        "#FFC832",
+        "#81B0D4A8"
+      ],
+      "images": [
+        "/images/p-linen.webp"
+      ],
+      "colors": [
+        "beige",
+        "white",
+        "amber"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 214,
+        "height": 62,
+        "depth": 88
+      }
+    },
+    {
+      "id": "sienna-accent-chair",
+      "name": "Sienna Accent Chair",
+      "category": "armchairs",
+      "price": 400,
+      "rating": 5,
+      "reviews": 3,
+      "swatches": [
+        "#FFE1ACF5",
+        "#D8E1E8",
+        "#FFEBEB"
+      ],
+      "images": [
+        "/images/p-sienna.webp"
+      ],
+      "colors": [
+        "amber",
+        "white",
+        "pink"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": false,
+      "size": {
+        "width": 72,
+        "height": 58,
+        "depth": 74
+      }
+    },
+    {
+      "id": "harbor-loveseat",
+      "name": "Harbor Loveseat",
+      "category": "sofas",
+      "price": 700,
+      "rating": 5,
+      "reviews": 15,
+      "swatches": [
+        "#E6E0D5DE",
+        "#FFEBEB"
+      ],
+      "images": [
+        "/images/p-harbor.webp"
+      ],
+      "colors": [
+        "beige",
+        "amber"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 168,
+        "height": 63,
+        "depth": 86
+      }
+    },
+    {
+      "id": "danish-court-lounge",
+      "name": "Danish court lounge",
+      "category": "armchairs",
+      "price": 1170,
+      "compareAt": 1300,
+      "badge": "sale",
+      "rating": 5,
+      "reviews": 25,
+      "swatches": [
+        "#EDD9C4D6",
+        "#FD95AD3B",
+        "#F9F2E1"
+      ],
+      "images": [
+        "/images/p-danish.webp"
+      ],
+      "fullGallery": true,
+      "colors": [
+        "beige",
+        "pink"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 72,
+        "height": 66,
+        "depth": 78
+      }
+    },
+    {
+      "id": "skyline-tufted-sofa",
+      "name": "Skyline Tufted Sofa",
+      "category": "living",
+      "price": 700,
+      "rating": 5,
+      "reviews": 4,
+      "swatches": [
+        "#8B8E66",
+        "#86D1FF",
+        "#FFBEB1",
+        "#737373"
+      ],
+      "images": [
+        "/images/p-skyline.webp"
+      ],
+      "compareAt": 800,
+      "colors": [
+        "green",
+        "purple",
+        "pink"
+      ],
+      "material": "velvet",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 220,
+        "height": 64,
+        "depth": 90
+      }
+    },
+    {
+      "id": "aurora-lounge-chair",
+      "name": "Aurora Lounge Chair",
+      "category": "living",
+      "price": 500,
+      "rating": 4.5,
+      "reviews": 15,
+      "swatches": [
+        "#BFA38B",
+        "#F7BE42",
+        "#FFD9D9C7",
+        "#957762C4"
+      ],
+      "images": [
+        "/images/p-aurora.webp"
+      ],
+      "colors": [
+        "amber",
+        "beige"
+      ],
+      "material": "velvet",
+      "inStock": false,
+      "online": true,
+      "size": {
+        "width": 80,
+        "height": 68,
+        "depth": 82
+      }
+    },
+    {
+      "id": "oak-crest-dining-chair",
+      "name": "Oak Crest Dining Chair",
+      "category": "living",
+      "price": 500,
+      "rating": 5,
+      "reviews": 3,
+      "swatches": [
+        "#BFA38B",
+        "#EDC98DCF"
+      ],
+      "images": [
+        "/images/p-oakcrest.webp"
+      ],
+      "colors": [
+        "beige",
+        "amber"
+      ],
+      "material": "leather",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 46,
+        "height": 52,
+        "depth": 50
+      }
+    },
+    {
+      "id": "windsor-dining-chair",
+      "name": "Windsor Dining Chair",
+      "category": "dining",
+      "price": 600,
+      "badge": "new",
+      "rating": 5,
+      "reviews": 120,
+      "swatches": [
+        "#CFBCA7BD",
+        "#E6E0D5DE",
+        "#BFA57180",
+        "#EEE3CEA1"
+      ],
+      "images": [
+        "/images/p-windsor.webp"
+      ],
+      "colors": [
+        "beige",
+        "white"
+      ],
+      "material": "coated",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 48,
+        "height": 55,
+        "depth": 52
+      }
+    },
+    {
+      "id": "marlow-accent-chair",
+      "name": "Marlow Accent Chair",
+      "category": "living",
+      "price": 480,
+      "rating": 3.5,
+      "reviews": 20,
+      "swatches": [
+        "#B2A79F",
+        "#98BBD387"
+      ],
+      "images": [
+        "/images/p-marlow.webp"
+      ],
+      "colors": [
+        "white",
+        "purple"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 70,
+        "height": 61,
+        "depth": 76
+      }
+    },
+    {
+      "id": "blush-haven-sofa",
+      "name": "Blush Haven Sofa",
+      "category": "living",
+      "price": 600,
+      "rating": 5,
+      "reviews": 12,
+      "swatches": [
+        "#D29D47",
+        "#FFD9D9C7"
+      ],
+      "images": [
+        "/images/p-blush.webp"
+      ],
+      "colors": [
+        "pink",
+        "beige"
+      ],
+      "material": "velvet",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 196,
+        "height": 63,
+        "depth": 92
+      }
+    },
+    {
+      "id": "elm-dining-chair",
+      "name": "Elm Dining Chair",
+      "category": "living",
+      "price": 500,
+      "rating": 5,
+      "reviews": 46,
+      "swatches": [
+        "#B2A79F",
+        "#EDD9C4D6",
+        "#BFA57180"
+      ],
+      "images": [
+        "/images/p-elm.webp"
+      ],
+      "compareAt": 600,
+      "badge": "sale",
+      "colors": [
+        "beige",
+        "white"
+      ],
+      "material": "leather",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 45,
+        "height": 57,
+        "depth": 50
+      }
+    },
+    {
+      "id": "sienna-loveseat",
+      "name": "Sienna Loveseat",
+      "category": "living",
+      "price": 680,
+      "rating": 4.5,
+      "reviews": 78,
+      "swatches": [
+        "#E67A32",
+        "#A095FE"
+      ],
+      "images": [
+        "/images/p-siennals.webp"
+      ],
+      "colors": [
+        "amber",
+        "purple"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": false,
+      "size": {
+        "width": 158,
+        "height": 62,
+        "depth": 84
+      }
+    },
+    {
+      "id": "willow-sofa",
+      "name": "Willow Sofa",
+      "category": "living",
+      "price": 780,
+      "rating": 5,
+      "reviews": 12,
+      "swatches": [
+        "#B9E4C647",
+        "#EDC98DCF"
+      ],
+      "images": [
+        "/images/p-willow.webp"
+      ],
+      "colors": [
+        "green",
+        "beige"
+      ],
+      "material": "fabric",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 226,
+        "height": 60,
+        "depth": 94
+      }
+    },
+    {
+      "id": "sage-lounge-chair",
+      "name": "Sage Lounge Chair",
+      "category": "living",
+      "price": 450,
+      "rating": 4.5,
+      "reviews": 43,
+      "swatches": [
+        "#98BBD387",
+        "#A4EBCA"
+      ],
+      "images": [
+        "/images/p-sage.webp"
+      ],
+      "colors": [
+        "green"
+      ],
+      "material": "coated",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 74,
+        "height": 65,
+        "depth": 80
+      }
+    },
+    {
+      "id": "nordic-wingback-chair",
+      "name": "Nordic Wingback Chair",
+      "category": "living",
+      "price": 380,
+      "rating": 5,
+      "reviews": 7,
+      "swatches": [
+        "#98BBD387"
+      ],
+      "images": [
+        "/images/p-nordic.webp"
+      ],
+      "colors": [
+        "purple"
+      ],
+      "material": "velvet",
+      "inStock": false,
+      "online": true,
+      "size": {
+        "width": 78,
+        "height": 69,
+        "depth": 84
+      }
+    },
+    {
+      "id": "olive-shell-chair",
+      "name": "Olive Shell Chair",
+      "category": "living",
+      "price": 500,
+      "rating": 5,
+      "reviews": 56,
+      "swatches": [
+        "#5F8541",
+        "#B2A79F",
+        "#EDC98DCF",
+        "#B5AA9FA6"
+      ],
+      "images": [
+        "/images/p-olive.webp"
+      ],
+      "compareAt": 600,
+      "badge": "sale",
+      "colors": [
+        "green",
+        "beige"
+      ],
+      "material": "leather",
+      "inStock": true,
+      "online": true,
+      "size": {
+        "width": 68,
+        "height": 60,
+        "depth": 72
+      }
+    }
+  ],
+  "extraProducts": [
+    {
+      "id": "oslo-lounge-chair",
+      "name": "Oslo Lounge Chair",
+      "category": "armchairs",
+      "price": 900,
+      "compareAt": 1000,
+      "rating": 5,
+      "reviews": 18,
+      "swatches": [
+        "#EDD9C4D6",
+        "#BFA38B"
+      ],
+      "images": [
+        "/images/p-oslo.webp"
+      ]
+    }
+  ]
+}

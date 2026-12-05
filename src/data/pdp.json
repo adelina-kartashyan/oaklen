@@ -1,0 +1,323 @@
+{
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Rooms",
+      "href": "/#rooms"
+    },
+    {
+      "label": "Living room",
+      "href": "/shop"
+    }
+  ],
+  "details": {
+    "danish-court-lounge": {
+      "description": "Danish court lounge is a contemporary armchair designed for everyday comfort, with supportive padding, balanced proportions, and a timeless design made for daily use.",
+      "rating": 5.0,
+      "reviews": 25,
+      "price": 1170,
+      "compareAt": 1300,
+      "badge": "sale",
+      "gallery": [
+        {
+          "src": "/images/danish-1.webp",
+          "alt": "Danish court lounge, front three-quarter view",
+          "fit": "contain"
+        },
+        {
+          "src": "/images/danish-2.webp",
+          "alt": "Danish court lounge in a living room",
+          "fit": "cover"
+        },
+        {
+          "src": "/images/danish-3.webp",
+          "alt": "Danish court lounge, angled view",
+          "fit": "cover"
+        },
+        {
+          "src": "/images/danish-4.webp",
+          "alt": "Danish court lounge, back view",
+          "fit": "contain"
+        },
+        {
+          "src": "/images/danish-5.webp",
+          "alt": "Danish court lounge, side view",
+          "fit": "contain"
+        },
+        {
+          "src": "/images/danish-6.webp",
+          "alt": "Danish court lounge, woven seat detail",
+          "fit": "cover"
+        }
+      ],
+      "about": {
+        "paragraphs": [
+          "Danish court lounge is a contemporary armchair designed for everyday comfort.",
+          "Soft, quilted upholstery meets a structured silhouette, creating a balanced form that feels both inviting and architectural.",
+          "Thoughtfully proportioned for relaxed seating, it works equally well as a statement piece or part of a larger living space."
+        ],
+        "designer": "Donald John",
+        "article": "905.331.74"
+      }
+    }
+  },
+  "trust": {
+    "guarantee": {
+      "years": 10,
+      "label": "10 year guarantee"
+    },
+    "chips": [
+      {
+        "icon": "plant",
+        "label": "Eco friendly"
+      },
+      {
+        "icon": "cat",
+        "label": "Pet friendly"
+      },
+      {
+        "icon": "toy",
+        "label": "Toy friendly"
+      },
+      {
+        "icon": "liquid",
+        "label": "Liquid resistant"
+      }
+    ]
+  },
+  "configurator": {
+    "title": "Customize your chair",
+    "upholsteryTypes": [
+      "Fabric",
+      "Velvet",
+      "Leather",
+      "Outdoor"
+    ],
+    "materials": [
+      {
+        "id": "woven",
+        "label": "Woven fabric",
+        "image": "/images/mat-woven.webp"
+      },
+      {
+        "id": "boucle",
+        "label": "Boucle fabric",
+        "image": "/images/mat-boucle.webp"
+      },
+      {
+        "id": "linen",
+        "label": "Linen blend",
+        "image": "/images/mat-linen.webp"
+      },
+      {
+        "id": "leather",
+        "label": "Leather",
+        "image": "/images/mat-leather.webp"
+      },
+      {
+        "id": "outdoor",
+        "label": "Outdoor fabric",
+        "image": "/images/mat-outdoor.webp"
+      }
+    ],
+    "colors": [
+      {
+        "id": "beige",
+        "label": "Beige",
+        "value": "rgb(237 217 196 / 0.84)"
+      },
+      {
+        "id": "blush",
+        "label": "Blush",
+        "value": "rgb(253 149 173 / 0.23)"
+      },
+      {
+        "id": "sand",
+        "label": "Sand",
+        "value": "#f9f2e1"
+      }
+    ],
+    "options": [
+      {
+        "id": "frame",
+        "label": "Frame finish",
+        "values": [
+          "Natural Oak",
+          "Walnut",
+          "Black Oak"
+        ]
+      },
+      {
+        "id": "fill",
+        "label": "Cushion Fill",
+        "help": "Standard foam is medium firm. Down blend is softer and settles over time.",
+        "values": [
+          "Standard Foam",
+          "Down Blend"
+        ]
+      },
+      {
+        "id": "arms",
+        "label": "Armrests",
+        "values": [
+          "Fixed Wood Arm",
+          "Padded Arm"
+        ]
+      }
+    ],
+    "upholsteryHelp": "Choose the upholstery type, then pick the material."
+  },
+  "delivery": {
+    "title": "Free Delivery",
+    "eta": "Get it by Feb 10-12 based on location",
+    "location": "Los Angeles, 90011",
+    "note": "Fees & Taxes included at checkout"
+  },
+  "information": [
+    {
+      "title": "Product details",
+      "heading": "Design & Comfort",
+      "body": "A sculpted wingback shape with plush cushioning that supports a relaxed yet upright sitting position. Designed for everyday comfort, from reading to lounging."
+    },
+    {
+      "title": "Delivery & return",
+      "heading": "Free delivery, 30 day returns",
+      "body": "Delivered fully assembled to the room of your choice. If it is not right, return it within 30 days for a full refund."
+    },
+    {
+      "title": "How you can pay",
+      "heading": "Pay your way",
+      "body": "Visa, Mastercard, Discover, PayPal and Google Pay. Split the price into 4 interest-free payments with Klarna."
+    },
+    {
+      "title": "Dimensions & weight",
+      "heading": "Size",
+      "body": "W 72 cm x D 78 cm x H 74 cm. Seat height 38 cm. Weight 11 kg."
+    }
+  ],
+  "reviewsSection": {
+    "average": "5.00",
+    "count": 25,
+    "sortOptions": [
+      "Relevance",
+      "Newest",
+      "Oldest",
+      "Highest rated"
+    ],
+    "ratingCounts": {
+      "5": 19,
+      "4": 4,
+      "3": 1,
+      "2": 1,
+      "1": 0,
+      "none": 0
+    },
+    "items": [
+      {
+        "name": "Anna Petterson",
+        "city": "Chicago, IL",
+        "avatar": "/images/avatar-anna.webp",
+        "rating": 5,
+        "date": "2025-08-25",
+        "text": "This sofa completely transformed my living room. It’s stylish, incredibly comfortable, and the quality is outstanding. I love how cozy it feels after a long day—definitely one of the best purchases I’ve made!"
+      },
+      {
+        "name": "Jerome Jones",
+        "city": "Chicago, IL",
+        "avatar": "/images/avatar-jerome.webp",
+        "rating": 4.5,
+        "date": "2025-09-22",
+        "text": "This lounge exceeded my expectations.” The build quality is excellent, and it’s surprisingly supportive without feeling stiff. Friends and family always comment on how stylish it looks. Easy to assemble and even easier to enjoy — highly recommend!"
+      },
+      {
+        "name": "John Denver",
+        "city": "New York, NJ",
+        "avatar": "/images/avatar-john.webp",
+        "rating": 4.5,
+        "date": "2026-02-25",
+        "text": "Absolutely in love with the Lounge Ultramarin! The fabric feels premium and soft, and the deep color makes it the perfect centerpiece for our living room. It’s super comfy even after sitting for hours — great for lounging, reading, or just relaxing. Worth every penny!"
+      },
+      {
+        "name": "June Bertran",
+        "city": "Los Angeles, CA",
+        "avatar": "/images/avatar-june.webp",
+        "rating": 5,
+        "date": "2025-08-17",
+        "text": "Best upgrade we’ve made to our home.” The Ultramarin feels cozy but still looks modern and refined. The cushions hold their shape well, and the color stays rich even after weeks of use. Perfect balance of comfort and style!"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "id": "luna",
+      "name": "Luna Sectional Sofa",
+      "image": "/images/pair-luna.webp",
+      "badge": "bestseller"
+    },
+    {
+      "id": "cane",
+      "name": "Cane Lounge Chair",
+      "image": "/images/pair-cane.webp",
+      "badge": "new",
+      "href": "/products/cane-lounge-chair"
+    },
+    {
+      "id": "avery",
+      "name": "Avery Sectional Sofa",
+      "image": "/images/pair-avery.webp",
+      "badge": "sale"
+    },
+    {
+      "id": "willow",
+      "name": "Willow Dining Chair",
+      "image": "/images/pair-willow.webp",
+      "badge": "bestseller"
+    },
+    {
+      "id": "sage",
+      "name": "Sage Armchair",
+      "image": "/images/pair-sage.webp"
+    },
+    {
+      "id": "harper",
+      "name": "Harper Sideboard",
+      "image": "/images/pair-harper.webp"
+    },
+    {
+      "id": "milan",
+      "name": "Milan Sofa",
+      "image": "/images/pair-milan.webp"
+    }
+  ],
+  "bagSuggestions": [
+    {
+      "name": "Soren Loveseat",
+      "price": 780,
+      "image": "/images/bag-soren.webp"
+    },
+    {
+      "name": "Willow Dining Chair",
+      "price": 300,
+      "image": "/images/bag-willow.webp"
+    },
+    {
+      "name": "Haven Sofa",
+      "price": 800,
+      "image": "/images/bag-haven.webp"
+    },
+    {
+      "name": "Sienna Accent Chair",
+      "price": 400,
+      "image": "/images/bag-sienna.webp",
+      "href": "/products/sienna-accent-chair"
+    },
+    {
+      "name": "Swivel lounge",
+      "price": 780,
+      "image": "/images/bag-swivel.webp"
+    }
+  ]
+}

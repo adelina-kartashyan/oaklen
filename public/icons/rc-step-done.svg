@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Circle">
+<path id="Input" d="M16 32C24.8366 32 32 24.8366 32 16C32 7.16344 24.8366 0 16 0C7.16344 0 0 7.16344 0 16C0 24.8366 7.16344 32 16 32Z" fill-rule="evenodd" clip-rule="evenodd" fill="#76B8A0"/>
+<g id="State">
+</g>
+<g id="icon/check">
+<path id="stroke" d="M9 15.2156L12.4994 18.9863C13.2678 19.8143 14.569 19.8421 15.372 19.0475L23 11.5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke="#FFFEFC"/>
+</g>
+</g>
+</svg>

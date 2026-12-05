@@ -1,0 +1,295 @@
+{
+  "hero": {
+    "eyebrow": "Sustainable furniture · Made to last",
+    "title": "Spaces that feel like",
+    "accent": "Home.",
+    "body": "Thoughtfully crafted pieces made with sustainable materials, built to last for years — not seasons.",
+    "cta": {
+      "label": "Shop by room",
+      "href": "#rooms"
+    },
+    "slides": [
+      {
+        "src": "/images/hero-chair.webp",
+        "alt": "Grey upholstered chair with oak legs"
+      },
+      {
+        "src": "/images/p-danish.webp",
+        "alt": "Danish court lounge chair"
+      },
+      {
+        "src": "/images/p-haven.webp",
+        "alt": "Haven lounge chair"
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "sofas",
+      "name": "Sofas & sectionals",
+      "image": "/images/cat-sofas.webp"
+    },
+    {
+      "id": "armchairs",
+      "name": "Armchair",
+      "image": "/images/cat-armchair.webp"
+    },
+    {
+      "id": "lamps",
+      "name": "Lamps",
+      "image": "/images/cat-lamps.webp"
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "image": "/images/cat-office.webp"
+    }
+  ],
+  "products": [
+    {
+      "id": "cane-lounge-chair",
+      "name": "Cane Lounge Chair",
+      "category": "armchairs",
+      "price": 600,
+      "rating": 5,
+      "reviews": 10,
+      "swatches": [
+        "#B2A79F",
+        "#BFA38B",
+        "#9FE06E3B",
+        "#FFEBEB"
+      ],
+      "images": [
+        "/images/p-cane.webp"
+      ]
+    },
+    {
+      "id": "sienna-accent-chair",
+      "name": "Sienna Accent Chair",
+      "category": "armchairs",
+      "price": 400,
+      "rating": 5,
+      "reviews": 3,
+      "swatches": [
+        "#FFE1ACF5",
+        "#D8E1E8",
+        "#FFEBEB"
+      ],
+      "images": [
+        "/images/p-sienna.webp"
+      ]
+    },
+    {
+      "id": "linen-retreat-sofa",
+      "name": "Linen Retreat Sofa",
+      "category": "sofas",
+      "price": 800,
+      "rating": 5,
+      "reviews": 12,
+      "swatches": [
+        "#CFBCA7BD",
+        "#D59E5045",
+        "#FFC832",
+        "#81B0D4A8"
+      ],
+      "images": [
+        "/images/p-linen.webp"
+      ]
+    },
+    {
+      "id": "danish-court-lounge",
+      "name": "Danish court lounge",
+      "category": "armchairs",
+      "price": 1170,
+      "compareAt": 1300,
+      "badge": "sale",
+      "rating": 5,
+      "reviews": 25,
+      "swatches": [
+        "#EDD9C4D6",
+        "#FD95AD3B",
+        "#F9F2E1"
+      ],
+      "images": [
+        "/images/p-danish.webp"
+      ],
+      "fullGallery": true
+    },
+    {
+      "id": "harbor-loveseat",
+      "name": "Harbor Loveseat",
+      "category": "sofas",
+      "price": 700,
+      "badge": "bestseller",
+      "rating": 5,
+      "reviews": 15,
+      "swatches": [
+        "#E6E0D5DE",
+        "#FFEBEB"
+      ],
+      "images": [
+        "/images/p-harbor.webp"
+      ]
+    },
+    {
+      "id": "windsor-dining-chair",
+      "name": "Windsor Dining Chair",
+      "category": "dining",
+      "price": 450,
+      "badge": "new",
+      "rating": 5,
+      "reviews": 22,
+      "swatches": [
+        "#CFBCA7BD",
+        "#E6E0D5DE",
+        "#BFA57180",
+        "#EEE3CEA1"
+      ],
+      "images": [
+        "/images/p-windsor.webp"
+      ]
+    },
+    {
+      "id": "haven-lounge-chair",
+      "name": "Haven Lounge Chair",
+      "category": "armchairs",
+      "price": 900,
+      "compareAt": 1000,
+      "rating": 5,
+      "reviews": 32,
+      "swatches": [
+        "#FFE1ACF5",
+        "#FFD9D9C7",
+        "#A095FE",
+        "#CED3D6"
+      ],
+      "images": [
+        "/images/p-haven.webp"
+      ]
+    },
+    {
+      "id": "solis-pendant-lamp",
+      "name": "Solis Pendant Lamp",
+      "category": "lamps",
+      "price": 250,
+      "rating": 5,
+      "reviews": 48,
+      "swatches": [
+        "#FFECB4",
+        "#A4EBCA"
+      ],
+      "images": [
+        "/images/p-solis.webp"
+      ]
+    }
+  ],
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living room",
+      "image": "/images/room-living.webp"
+    },
+    {
+      "id": "dining",
+      "name": "Dining room",
+      "image": "/images/room-dining.webp"
+    },
+    {
+      "id": "porch",
+      "name": "Porch",
+      "image": "/images/room-porch.webp"
+    },
+    {
+      "id": "office",
+      "name": "Home office",
+      "image": "/images/room-office.webp"
+    }
+  ],
+  "insights": {
+    "sustainability": {
+      "section": "Sustainability",
+      "title": "Designed responsibly.",
+      "body": "We prioritize FSC-certified wood, low-emission finishes, and recyclable packaging. Because good design should also do good.",
+      "cta": "Our sustainability standards",
+      "image": "/images/insight-sustain.webp",
+      "alt": "Living room with a lounge chair, plant and empty frame"
+    },
+    "inspiration": {
+      "section": "Inspiration & Ideas",
+      "title": "How to design a small living room that feels open",
+      "body": "Practical layout tips, furniture sizing guidance, and styling advice.",
+      "cta": "Read more",
+      "image": "/images/insight-ideas.webp",
+      "alt": "Cream loveseat with a throw and small vases"
+    }
+  },
+  "help": [
+    {
+      "title": "Visit a Showroom",
+      "body": "Experience our furniture in person and get expert guidance.",
+      "cta": "View locations",
+      "image": "/images/help-showroom.webp"
+    },
+    {
+      "title": "Order Samples",
+      "body": "Bring Oaklen's materials into your home before you decide.",
+      "cta": "Order samples",
+      "image": "/images/help-samples-wide.webp"
+    },
+    {
+      "title": "Talk to an Expert",
+      "body": "Connect with a design expert for tailored recommendations and styling advice.",
+      "cta": "Book a consultation",
+      "image": "/images/help-expert.webp"
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          "Sustainability",
+          "Materials & Craft",
+          "Design Philosophy",
+          "Careers",
+          "Meet the makers",
+          "Press"
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          "The Journal",
+          "Help & support",
+          "Buying Guides",
+          "Size Guides",
+          "Room Planner",
+          "Fabric Samples",
+          "Designers Program",
+          "Inspiration Gallery"
+        ]
+      },
+      {
+        "title": "The Oaklen Standard",
+        "links": [
+          "Secure Payments",
+          "10-Year Guarantee",
+          "30-Day Returns",
+          "Certified Materials",
+          "Sustainable Packaging"
+        ]
+      },
+      {
+        "title": "Customer Service",
+        "links": [
+          "Delivery information",
+          "Returns & refunds",
+          "Contact support",
+          "Assembly & care",
+          "Warranty",
+          "Design Consult"
+        ]
+      }
+    ]
+  }
+}

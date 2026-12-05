@@ -1,0 +1,10 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Review Stars" clip-path="url(#clip0_0_515)">
+<path id="Star" d="M11.1062 2.28117C11.4752 1.54583 12.5248 1.54583 12.8938 2.28117L15.6958 7.86536L21.709 8.95933C22.4851 9.10053 22.7998 10.0427 22.2643 10.622L17.98 15.2571L18.8464 21.5915C18.9561 22.3941 18.1159 22.9874 17.3963 22.6153L12 19.8254L6.60365 22.6153C5.88403 22.9874 5.04383 22.3941 5.15361 21.5915L6.01998 15.2571L1.73562 10.622C1.20019 10.0427 1.51489 9.10053 2.29097 8.95933L8.30414 7.86536L11.1062 2.28117Z" fill="#FFCC5B" stroke-width="1.5" stroke="#9A5D43"/>
+</g>
+<defs>
+<clipPath id="clip0_0_515">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
