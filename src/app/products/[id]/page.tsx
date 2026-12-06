@@ -14,6 +14,7 @@ import type { BadgeKind } from "@/components/ui/Badge";
 import { Icon } from "@/components/ui/Icon";
 import { Stars } from "@/components/ui/Stars";
 import { StatusBadge } from "@/components/ui/StatusBadge";
+import { StockBadge } from "@/components/ui/StockBadge";
 import pdp from "@/data/pdp.json";
 import shop from "@/data/shop.json";
 import { catalog, type Product } from "@/lib/catalog";
@@ -167,7 +168,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
                 />
               </div>
               <div>
-                <StatusBadge icon>In stock, ready to ship</StatusBadge>
+                <StockBadge>In stock, ready to ship</StockBadge>
               </div>
               <DeliverySelector {...delivery} />
               <div className="desk:hidden">{info}</div>
