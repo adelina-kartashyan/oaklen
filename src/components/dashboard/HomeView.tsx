@@ -592,9 +592,9 @@ function QuickActions() {
                 >
                   <Icon name={a.icon} size={24} />
                 </span>
-                <span className="flex min-w-0 flex-col">
+                <span className="flex min-w-0 flex-col gap-1.5">
                   <span className="font-body text-xl leading-[27px] text-text-primary">{a.title}</span>
-                  <span className="font-body text-xs leading-4 text-text-secondary uppercase">{a.desc}</span>
+                  <span className="font-body text-sm leading-5 text-text-secondary">{a.desc}</span>
                 </span>
               </div>
               <Link
