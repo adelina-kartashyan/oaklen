@@ -172,7 +172,7 @@ export function RadioList({
   );
 }
 
-// Figma "Dropdown menu list_color": 80px circles in rows of three, label and count below.
+// Figma "Dropdown menu list_color": 48px circles in rows of four (was 80px), label and count below.
 // Selected: dark 2px ring, white gap and a check. White gets a gold outline.
 export function ColorSelector({
   colors,
@@ -186,23 +186,23 @@ export function ColorSelector({
   onToggle: (id: string) => void;
 }) {
   return (
-    <fieldset className="grid w-full grid-cols-3 justify-items-center">
+    <fieldset className="grid w-full grid-cols-4 justify-items-center gap-y-1">
       <legend className="sr-only">Color</legend>
       {colors.map((c) => {
         const on = selected.includes(c.id);
         return (
-          <label key={c.id} className="group/color flex cursor-pointer flex-col items-center gap-2 px-3 py-2.5">
+          <label key={c.id} className="group/color flex cursor-pointer flex-col items-center gap-1.5 px-1 py-2">
             <input type="checkbox" checked={on} onChange={() => onToggle(c.id)} className="peer sr-only" />
             <span
-              className={`flex size-20 items-center justify-center rounded-full border-2 transition-[border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover/color:scale-105 group-active/color:scale-95 peer-focus-visible:shadow-[0_0_0_4px_rgb(237_209_170/0.75)] ${
+              className={`flex size-12 items-center justify-center rounded-full border-2 transition-[border-color,transform,box-shadow] duration-300 ease-[cubic-bezier(0.34,1.56,0.64,1)] group-hover/color:scale-105 group-active/color:scale-95 peer-focus-visible:shadow-[0_0_0_4px_rgb(237_209_170/0.75)] ${
                 on ? "border-btn-primary" : "border-transparent group-hover/color:border-[rgb(181_170_159/0.6)]"
               }`}
             >
               <span
-                className={`flex items-center justify-center rounded-full transition-all ${on ? "size-[72px]" : "size-full"}`}
+                className={`flex items-center justify-center rounded-full transition-all ${on ? "size-9" : "size-full"}`}
                 style={{ background: c.value, border: c.border ? `1px solid ${c.border}` : undefined }}
               >
-                {on && <Icon name="check" size={24} className="motion-safe:animate-[check-pop_320ms_cubic-bezier(0.34,1.56,0.64,1)]" />}
+                {on && <Icon name="check" size={18} className="motion-safe:animate-[check-pop_320ms_cubic-bezier(0.34,1.56,0.64,1)]" />}
               </span>
             </span>
             <span className={`flex flex-col items-center gap-0.5 font-body text-sm leading-[18px] ${on ? "font-medium text-text-primary" : "text-text-secondary"}`}>
