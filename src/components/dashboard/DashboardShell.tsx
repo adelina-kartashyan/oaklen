@@ -79,20 +79,23 @@ export function DashboardShell({
             <SideMenu active={active} />
           </div>
         </aside>
-        <div className="@container/main min-w-0 flex-1 pb-[88px] md:pb-0">
-          {children}
+        {/* The footer sits in the content column, so the sidebar runs to the bottom of the page
+            and Log out stays pinned to the bottom of the screen even when you reach the footer. */}
+        <div className="flex min-w-0 flex-1 flex-col">
+          <div className="@container/main min-w-0 flex-1 pb-[88px] md:pb-0">
+            {children}
+          </div>
+          <footer className="flex flex-col items-center gap-2 border-t border-[rgb(181_170_159/0.35)] bg-nav px-4 pt-5 pb-[104px] font-body text-sm text-text-secondary md:h-14 md:flex-row md:justify-center md:gap-8 md:py-0">
+            <span>© 2026 Oaklen. All rights reserved.</span>
+            <a href="#privacy" className="link-draw">
+              Privacy policy
+            </a>
+            <a href="#terms" className="link-draw">
+              Terms and conditions
+            </a>
+          </footer>
         </div>
       </div>
-
-      <footer className="flex flex-col items-center gap-2 border-t border-[rgb(181_170_159/0.35)] bg-nav px-4 pt-5 pb-[104px] font-body text-sm text-text-secondary md:h-14 md:flex-row md:justify-center md:gap-8 md:py-0">
-        <span>© 2026 Oaklen. All rights reserved.</span>
-        <a href="#privacy" className="link-draw">
-          Privacy policy
-        </a>
-        <a href="#terms" className="link-draw">
-          Terms and conditions
-        </a>
-      </footer>
 
       <MobileTabBar active={active === "Track deliveries" ? "track" : ["Reviews", "Wishlist"].includes(active) ? "engagement" : ["Returns & claims", "Address book", "Payment methods"].includes(active) ? "orders" : ["Account details", "Manage emails", "Social accounts", "Change password"].includes(active) ? "profile" : active.toLowerCase()} onProfile={() => setDrawer(true)} />
 
