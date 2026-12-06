@@ -70,7 +70,7 @@ export function Navigation() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border-mild/60 bg-nav shadow-raised">
+    <header className="sticky top-0 z-40 border-b border-border-mild/60 bg-page shadow-raised">
       <div className="container-page flex h-[60px] items-center justify-between gap-6 lg:h-auto lg:pt-10 lg:pb-6 desk:gap-16 desk:pt-14 desk:pb-8">
         <Link href="/" aria-label="Oaklen home" className="shrink-0">
           <Logo className="text-[28px] md:text-[34px] lg:hidden" />
@@ -124,7 +124,7 @@ export function Navigation() {
           role="dialog"
           aria-modal="true"
           aria-label="Menu"
-          className="fixed inset-0 z-50 flex flex-col gap-10 overflow-y-auto bg-nav pt-12 pb-10 lg:hidden"
+          className="fixed inset-0 z-50 flex flex-col gap-10 overflow-y-auto bg-page pt-12 pb-10 lg:hidden"
         >
           <div className="flex items-start justify-between px-6">
             <Link href="/" aria-label="Oaklen home" onClick={() => setOpen(false)}>
@@ -228,7 +228,7 @@ function HeartBadgeIcon({ n }: { n: number }) {
       {n > 0 && (
         <span
           key={`hbadge-${play}`}
-          className={`absolute -top-0.5 -right-1 flex size-6 items-center justify-center overflow-hidden rounded-full bg-btn-primary font-body text-[11px] leading-none tracking-[-0.02em] font-semibold text-text-inverse tabular-nums ring-2 ring-nav ${
+          className={`absolute -top-0.5 -right-1 flex size-6 items-center justify-center overflow-hidden rounded-full bg-btn-primary font-body text-[11px] leading-none tracking-[-0.02em] font-semibold text-text-inverse tabular-nums ring-2 ring-page ${
             anim ? "motion-safe:animate-[badge-pop_900ms_cubic-bezier(0.34,1.56,0.64,1)]" : ""
           }`}
         >
@@ -241,7 +241,7 @@ function HeartBadgeIcon({ n }: { n: number }) {
 
 // When something is added, the new count drops into the bag, the bag pulses, the number spins
 // and the badge pops, as in the "Add to bag" reference video.
-export function BagBadgeIcon({ n, size = 30 }: { n: number; size?: number }) {
+export function BagBadgeIcon({ n, size = 30, badge }: { n: number; size?: number; badge?: string }) {
   const prev = useRef(n);
   const ready = useRef(false);
   const [play, setPlay] = useState(0);
@@ -262,7 +262,9 @@ export function BagBadgeIcon({ n, size = 30 }: { n: number; size?: number }) {
       {n > 0 && (
         <span
           key={`badge-${play}`}
-          className={`absolute -top-0.5 -right-1 flex size-6 items-center justify-center rounded-full bg-btn-primary font-body text-[11px] leading-none tracking-[-0.02em] font-semibold text-text-inverse tabular-nums ring-2 ring-nav ${
+          className={`absolute flex items-center justify-center rounded-full bg-btn-primary font-body leading-none text-text-inverse tabular-nums ring-2 ring-page ${
+            badge ?? "-top-0.5 -right-1 size-6 text-[11px] tracking-[-0.02em] font-semibold"
+          } ${
             anim ? "motion-safe:animate-[badge-arrive_1400ms_cubic-bezier(0.2,0.8,0.2,1)]" : ""
           }`}
         >

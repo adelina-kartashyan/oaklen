@@ -13,7 +13,7 @@ const legal = ["Privacy Policy", "Terms and conditions"];
 export default function CheckoutPage() {
   return (
     <div className="flex min-h-screen flex-col bg-white">
-      <header className="border-b border-border-mild/60 bg-nav md:border-0 md:bg-white">
+      <header className="border-b border-border-mild/60 bg-page md:border-0">
         <div className="mx-auto flex h-[60px] max-w-[1456px] items-center justify-between px-6 md:h-auto md:px-12 md:pt-10 lg:px-24 desk:pt-20">
           <Link href="/" aria-label="Oaklen home">
             <Logo className="text-[28px] md:hidden" />

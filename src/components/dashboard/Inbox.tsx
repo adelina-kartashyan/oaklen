@@ -117,7 +117,7 @@ export function InboxButton({ kind, compact = false }: { kind: Kind; compact?: b
           <span
             aria-hidden="true"
             key={unread}
-            className={`absolute flex h-5 min-w-5 animate-[badge-arrive_300ms_ease-out] items-center justify-center rounded-full bg-btn-primary px-1.5 font-body text-xs leading-none font-medium text-text-inverse tabular-nums ring-2 ring-nav ${
+            className={`absolute flex h-5 min-w-5 animate-[badge-arrive_300ms_ease-out] items-center justify-center rounded-full bg-btn-primary px-1.5 font-body text-xs leading-none font-medium text-text-inverse tabular-nums ring-2 ring-page ${
               compact ? "-top-1 -right-1" : "top-0.5 right-0.5"
             }`}
           >

@@ -148,7 +148,7 @@ function TopBar({
   toggleRef: React.RefObject<HTMLButtonElement | null>;
 }) {
   return (
-    <header className="sticky top-0 z-40 hidden h-[96px] items-center border-b border-border-mild bg-nav md:flex lg:h-[120px]">
+    <header className="sticky top-0 z-40 hidden h-[96px] items-center border-b border-border-mild bg-page md:flex lg:h-[120px]">
       <div className="flex shrink-0 items-center gap-[22px] pr-6 pl-9 desk:w-[clamp(383px,22vw,440px)] desk:px-12">
         <Link href="/" aria-label="Oaklen home">
           <Logo className="text-[34px] lg:text-[40px]" />
@@ -187,7 +187,8 @@ function BagLink({ compact }: { compact?: boolean }) {
       aria-label={`Shopping bag, ${n} ${n === 1 ? "item" : "items"}`}
       className={`group/ic relative flex shrink-0 items-center justify-center rounded-full transition-[background-color,transform] duration-300 hover:bg-[rgb(237_209_170/0.3)] focus-visible:shadow-[0_0_0_4px_rgb(237_209_170/0.55)] focus-visible:outline-none active:scale-95 ${compact ? "size-10" : "size-12"}`}
     >
-      <BagBadgeIcon n={n} size={compact ? 28 : 26} />
+      {/* Same size, type and corner as the notifications badge next to it. */}
+      <BagBadgeIcon n={n} size={compact ? 28 : 26} badge={`h-5 min-w-5 px-1.5 text-xs font-medium ${compact ? "-top-1 -right-1" : "top-0.5 right-0.5"}`} />
     </Link>
   );
 }
@@ -336,7 +337,7 @@ export function SideMenu({
 // Phone header (Figma mobile frame): logo mark, search, bag, notifications with a count, menu.
 function MobileHeader({ onMenu }: { onMenu: () => void }) {
   return (
-    <header className="sticky top-0 z-40 flex h-16 items-center justify-between bg-nav px-[18px] shadow-[0_2px_10px_rgb(130_115_103/0.12)] md:hidden">
+    <header className="sticky top-0 z-40 flex h-16 items-center justify-between bg-page px-[18px] shadow-[0_2px_10px_rgb(130_115_103/0.12)] md:hidden">
       <Link href="/" aria-label="Oaklen home">
         <Logo className="text-[28px]" />
       </Link>
