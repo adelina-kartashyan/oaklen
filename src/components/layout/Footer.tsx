@@ -65,7 +65,7 @@ export function Footer() {
               </p>
               <h2 id={`${id}-nl`} className="mt-4 font-display text-[32px] leading-[40px] font-normal tracking-[-0.01em] text-balance text-text-primary md:text-[40px] md:leading-[48px] desk:text-[46px] desk:leading-[54px]">
                 Thoughtful updates,{" "}
-                <span className="text-text-accent italic">about once a month.</span>
+                <span className="text-text-accent not-italic">about once a month.</span>
               </h2>
               <p className="mt-4 max-w-[460px] font-body text-base leading-7 text-text-secondary md:text-lg md:leading-7">
                 New pieces, care tips and stories from the workshop.
@@ -120,7 +120,7 @@ export function Footer() {
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-10">
           <Logo label="Oaklen" className="text-[72px] leading-[0.85] md:text-[96px] desk:text-[120px]" />
           <p className="max-w-[440px] font-display text-[22px] leading-[30px] md:pb-2 md:text-right desk:text-[26px] desk:leading-[34px] font-normal text-balance text-text-primary">
-            Furniture made slowly, <span className="text-text-accent italic">to live with for a long time.</span>
+            Furniture made slowly, <span className="text-text-accent not-italic">to live with for a long time.</span>
           </p>
         </div>
 
