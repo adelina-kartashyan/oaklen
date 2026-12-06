@@ -77,7 +77,7 @@ export function DesignView() {
 /* ------------------------------------------------------------------ Intro */
 
 const paths = [
-  { n: "1", title: "Take the room quiz", body: "Four questions, about two minutes. You get pieces that fit your room and budget.", cta: "Start the quiz", href: "#quiz", image: "/images/help-samples-wide.webp" },
+  { n: "1", title: "Take the room quiz", body: "Four questions, about two minutes. You get pieces that fit your room and budget.", cta: "Start the quiz", href: "#quiz", image: "/images/help-swatches.webp" },
   { n: "2", title: "Talk to a designer", body: "A free 30-minute session by video or in one of our showrooms.", cta: "Book a session", href: "#session", image: "/images/help-expert.webp" },
   { n: "3", title: "Get inspired", body: "Real rooms with every piece in them, ready to shop.", cta: "See the rooms", href: "#rooms", image: "/images/room-living.webp" },
 ];

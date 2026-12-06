@@ -62,7 +62,7 @@ export function Hero() {
           {/* The headline is in the display font (The Seasons); the eyebrow and paragraph stay in the body font. Words rise out of their masks one by one; "Home." lands
               last in a bolder italic with an underline in the same colour that draws in under it. */}
           <h1
-            className="font-display text-[46px] leading-[1] font-semibold tracking-[-0.01em] text-text-primary md:text-[72px] desk:text-[clamp(72px,5.1vw,88px)]"
+            className="font-display text-[46px] leading-[1.15] font-semibold md:leading-[1] tracking-[-0.01em] text-text-primary md:text-[72px] desk:text-[clamp(72px,5.1vw,88px)]"
             aria-label={`${hero.title} ${hero.accent}`}
           >
             {hero.title.split(" ").slice(0, -2).map((w, idx) => (
