@@ -23,7 +23,7 @@ const variants: Record<Variant, string> = {
   primary: "bg-btn-primary text-text-inverse",
   // Figma Button/UI secondary flat: hover bg-flat-hover (#99743d), press bg-flat-pressed (#2f2722), white label and icon.
   secondary:
-    "group/btn border border-[rgb(181_170_159/0.55)] bg-white text-text-primary hover:border-transparent hover:bg-[rgb(237_209_170/0.28)]",
+    "group/btn border border-[rgb(181_170_159/0.55)] bg-white text-text-primary duration-200 hover:border-transparent hover:bg-[#99743d] hover:text-text-inverse active:border-transparent active:bg-[#2f2722] active:text-text-inverse focus-visible:border-transparent focus-visible:bg-[#99743d] focus-visible:text-text-inverse [&_img]:transition-[filter] [&_img]:duration-200 hover:[&_img]:brightness-0 hover:[&_img]:invert active:[&_img]:brightness-0 active:[&_img]:invert",
   text: "text-text-primary group",
 };
 

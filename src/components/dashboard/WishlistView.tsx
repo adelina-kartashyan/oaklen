@@ -227,7 +227,7 @@ export function WishlistView() {
                 type="button"
                 onClick={share}
                 disabled={!items.length}
-                className="group order-2 inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full border border-[#827367] bg-white px-6 font-heading text-base tracking-[0.6px] whitespace-nowrap text-[#6d6561] transition-colors hover:border-transparent hover:bg-[rgb(237_209_170/0.28)] hover:text-text-primary disabled:opacity-50 md:order-1"
+                className="group order-2 inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full border border-[#827367] bg-white px-6 font-heading text-base tracking-[0.6px] whitespace-nowrap text-[#6d6561] transition-colors hover:border-transparent hover:bg-[#99743d] hover:text-text-inverse active:border-transparent active:bg-[#2f2722] active:text-text-inverse disabled:opacity-50 md:order-1"
               >
                 <Icon name="wl-share" size={24} tint="currentColor" />
                 Share wishlist
@@ -490,7 +490,7 @@ function Card({
             onClick={onNotify}
             aria-pressed={notified}
             className={`inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border font-heading text-lg transition-colors ${
-              notified ? "border-[#5aa17d] bg-[rgb(185_228_198/0.28)] text-[#10654d]" : "border-[rgb(166_162_158/0.82)] bg-white text-text-secondary hover:border-transparent hover:bg-[rgb(237_209_170/0.28)] hover:text-text-primary"
+              notified ? "border-[#5aa17d] bg-[rgb(185_228_198/0.28)] text-[#10654d]" : "border-[rgb(166_162_158/0.82)] bg-white text-text-secondary hover:border-transparent hover:bg-[#99743d] hover:text-text-inverse active:border-transparent active:bg-[#2f2722] active:text-text-inverse"
             }`}
           >
             {notified ? (
@@ -514,7 +514,7 @@ function Card({
             type="button"
             onClick={onAdd}
             aria-label={`Add ${it.name} to cart`}
-            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-[rgb(166_162_158/0.82)] bg-white font-heading text-lg text-text-secondary transition-colors duration-300 group-hover/card:border-btn-primary group-hover/card:bg-btn-primary group-hover/card:text-text-inverse group-focus-within/card:border-btn-primary group-focus-within/card:bg-btn-primary group-focus-within/card:text-text-inverse"
+            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-[rgb(166_162_158/0.82)] bg-white font-heading text-lg text-text-secondary transition-colors duration-300 group-hover/card:border-[#99743d] group-hover/card:bg-[#99743d] group-hover/card:text-text-inverse group-focus-within/card:border-[#99743d] group-focus-within/card:bg-[#99743d] group-focus-within/card:text-text-inverse active:!border-[#2f2722] active:!bg-[#2f2722]"
           >
             <Icon name="wl-cart" size={24} tint="currentColor" />
             Add to cart

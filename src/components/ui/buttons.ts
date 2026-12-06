@@ -3,7 +3,7 @@
 // Shape    every button is a pill (rounded-full).
 // Variants primary     dark fill, the one main action of a view (liquid fill on hover)
 //          accent      gold fill, kept for special actions (Ask AI, Chat, Apply code)
-//          secondary   white with a soft border, warm wash on hover
+//          secondary   white with a soft border, gold fill on hover, dark on press, white label
 //          quiet       text only, warm wash on hover
 //          destructive red fill, only to confirm a delete inside a dialog
 //          danger      quiet red text, for Delete / Remove in rows and cards
@@ -25,7 +25,7 @@ const variants: Record<BtnVariant, string> = {
   primary: "btn-liquid bg-btn-primary text-text-inverse disabled:bg-[rgb(216_212_203/0.8)] disabled:text-[rgb(109_101_97/0.75)]",
   accent: "bg-btn-accent text-text-inverse hover:bg-[#8a6834] disabled:bg-[rgb(121_114_103/0.13)] disabled:text-[rgb(166_162_158/0.82)]",
   secondary:
-    "border border-[rgb(181_170_159/0.55)] bg-white text-text-primary hover:border-transparent hover:bg-[rgb(237_209_170/0.28)] aria-expanded:border-transparent aria-expanded:bg-[rgb(237_209_170/0.5)] disabled:opacity-60",
+    "border border-[rgb(181_170_159/0.55)] bg-white text-text-primary hover:border-transparent hover:bg-[#99743d] hover:text-text-inverse active:border-transparent active:bg-[#2f2722] active:text-text-inverse aria-expanded:border-transparent aria-expanded:bg-[#99743d] aria-expanded:text-text-inverse disabled:opacity-60 [&_img]:transition-[filter] hover:[&_img]:brightness-0 hover:[&_img]:invert active:[&_img]:brightness-0 active:[&_img]:invert aria-expanded:[&_img]:brightness-0 aria-expanded:[&_img]:invert",
   quiet: "text-text-primary hover:bg-[rgb(237_209_170/0.28)] aria-expanded:bg-[rgb(237_209_170/0.5)] disabled:opacity-60",
   destructive: "bg-[#c42f2f] text-white hover:bg-[#a82424] disabled:opacity-60",
   danger: "text-[#b42828] hover:bg-[rgb(255_217_217/0.5)] disabled:opacity-60",
