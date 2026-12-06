@@ -905,3 +905,15 @@ button[role="combobox"]:focus-visible {
 @keyframes step-spin { from { transform: rotate(-90deg) scale(0.7); } to { transform: none; } }
 @keyframes step-nudge { 0% { transform: scaleX(0.5); } 60% { transform: scaleX(1.2); } 100% { transform: none; } }
 @keyframes num-down { from { transform: translateY(-70%); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Side menus: a thin, fully rounded pill scrollbar in light grey, a touch deeper on hover.
+   Chrome ignores ::-webkit-scrollbar styling when scrollbar-color is set, so the standard
+   properties only apply in browsers without the webkit pseudo-elements (Firefox). */
+.quiet-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.quiet-scroll::-webkit-scrollbar-track { background: transparent; }
+.quiet-scroll::-webkit-scrollbar-thumb { background: #e4e4e4; border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+.quiet-scroll:hover::-webkit-scrollbar-thumb { background: #d4d4d4; background-clip: padding-box; }
+@supports not selector(::-webkit-scrollbar) {
+  .quiet-scroll { scrollbar-width: thin; scrollbar-color: #e4e4e4 transparent; }
+  .quiet-scroll:hover { scrollbar-color: #d4d4d4 transparent; }
+}

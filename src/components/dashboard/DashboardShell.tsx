@@ -112,7 +112,7 @@ export function DashboardShell({
             className={`absolute inset-0 bg-[rgb(47_39_34/0.35)] ${closing ? "opacity-0 transition-opacity duration-300" : "animate-[fade-in_250ms_ease-out]"}`}
           />
           <div
-            className={`absolute inset-y-0 left-0 flex w-[min(420px,calc(100vw-32px))] flex-col overflow-y-auto border-r border-border-mild bg-nav px-6 pt-5 pb-8 shadow-[8px_0_30px_rgb(47_39_34/0.15)] md:px-12 md:pt-8 ${
+            className={`absolute inset-y-0 left-0 flex w-[min(420px,calc(100vw-32px))] flex-col quiet-scroll overflow-y-auto border-r border-border-mild bg-nav px-6 pt-5 pb-8 shadow-[8px_0_30px_rgb(47_39_34/0.15)] md:px-12 md:pt-8 ${
               closing
                 ? "animate-[drawer-out_260ms_cubic-bezier(0.4,0,1,1)_forwards]"
                 : "animate-[drawer-in_420ms_cubic-bezier(0.16,1,0.3,1)]"
@@ -227,7 +227,7 @@ export function SideMenu({
 
   return (
     <>
-      <nav aria-label="Account" className="-mx-3 flex min-h-0 flex-1 flex-col gap-6 overflow-y-auto px-3 pb-[18px] [scrollbar-width:thin]">
+      <nav aria-label="Account" className="-mx-3 flex min-h-0 flex-1 flex-col gap-6 quiet-scroll overflow-y-auto px-3 pb-[18px]">
         {sideMenu.map((s) => {
           if (!s.links)
             return (
@@ -467,7 +467,7 @@ function SidemenuMobile({ closing, onClose }: { closing: boolean; onClose: () =>
       role="dialog"
       aria-modal="true"
       aria-label="Your Account"
-      className={`fixed inset-0 z-50 flex flex-col gap-10 overflow-y-auto bg-nav pt-12 pb-10 md:hidden ${
+      className={`fixed inset-0 z-50 flex flex-col gap-10 quiet-scroll overflow-y-auto bg-nav pt-12 pb-10 md:hidden ${
         closing
           ? "animate-[sm-out_260ms_cubic-bezier(0.4,0,1,1)_forwards]"
           : "animate-[sm-in_420ms_cubic-bezier(0.16,1,0.3,1)]"

@@ -124,7 +124,7 @@ export function Navigation() {
           role="dialog"
           aria-modal="true"
           aria-label="Menu"
-          className="fixed inset-0 z-50 flex flex-col gap-10 overflow-y-auto bg-page pt-12 pb-10 lg:hidden"
+          className="fixed inset-0 z-50 flex flex-col gap-10 quiet-scroll overflow-y-auto bg-page pt-12 pb-10 lg:hidden"
         >
           <div className="flex items-start justify-between px-6">
             <Link href="/" aria-label="Oaklen home" onClick={() => setOpen(false)}>
