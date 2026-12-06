@@ -10,6 +10,7 @@ export function StepButton({ children }: { children: React.ReactNode }) {
   return (
     <button
       type="submit"
+      data-step-cta
       className="flex min-h-14 w-full items-center justify-center rounded-btn bg-btn-primary px-7 py-3 font-heading text-lg text-text-inverse btn-liquid active:scale-[0.98]"
     >
       {children}

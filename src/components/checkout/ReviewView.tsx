@@ -81,6 +81,7 @@ export function ReviewSections({ setStep, onConfirm, total }: { setStep: (n: num
 
       <button
         type="button"
+        data-step-cta
         onClick={onConfirm}
         className="flex min-h-14 w-full items-center justify-center rounded-btn bg-btn-primary px-7 py-3 font-heading text-lg text-text-inverse btn-liquid"
       >

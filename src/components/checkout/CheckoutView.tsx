@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { BottomSheet } from "@/components/dashboard/BottomSheet";
 import { Icon } from "@/components/ui/Icon";
 import { TextField } from "@/components/ui/TextField";
 import { AddressStep } from "./AddressStep";
@@ -262,6 +263,7 @@ function ContactStep({ step, setStep }: { step: number; setStep: (n: number) => 
           />
           <button
             type="submit"
+            data-step-cta
             className="flex min-h-14 items-center justify-center rounded-btn bg-btn-primary px-7 py-3 font-heading text-lg text-text-inverse btn-liquid md:min-h-16 md:py-5"
           >
             Continue to address
@@ -277,6 +279,106 @@ function ContactStep({ step, setStep }: { step: number; setStep: (n: number) => 
   );
 }
 
+
+
+// Phones: a bar fixed to the bottom with the total and the current step's button. It shows only
+// while that step's own button is below the screen, hides while a field has focus (the keyboard
+// is up) and never doubles the button. Tapping the total opens the order in a bottom sheet.
+function MobileCheckoutBar({ items, subtotal, total, count }: { items: BagItem[]; subtotal: number; total: number; count: number }) {
+  const [cta, setCta] = useState<HTMLButtonElement | null>(null);
+  const [label, setLabel] = useState("");
+  const [below, setBelow] = useState(false);
+  const [typing, setTyping] = useState(false);
+  const [sheet, setSheet] = useState(false);
+
+  // The active step's button changes as the steps advance (and its label with the payment method).
+  useEffect(() => {
+    const find = () => {
+      const el = document.querySelector<HTMLButtonElement>("[data-step-cta]");
+      setCta((prev) => (prev === el ? prev : el));
+      setLabel(el?.textContent?.trim() ?? "");
+    };
+    find();
+    const mo = new MutationObserver(find);
+    mo.observe(document.querySelector("main") ?? document.body, { subtree: true, childList: true, characterData: true });
+    return () => mo.disconnect();
+  }, []);
+
+  // Only while the real button is further down the page; once scrolled past it, the bar stays away.
+  useEffect(() => {
+    if (!cta) return setBelow(false);
+    const io = new IntersectionObserver(([e]) => setBelow(!e.isIntersecting && e.boundingClientRect.top > 0));
+    io.observe(cta);
+    return () => io.disconnect();
+  }, [cta]);
+
+  useEffect(() => {
+    const isField = (t: EventTarget | null) =>
+      t instanceof HTMLElement && t.matches('input:not([type="checkbox"]):not([type="radio"]), textarea, select');
+    const on = (e: FocusEvent) => isField(e.target) && setTyping(true);
+    const off = () => window.setTimeout(() => setTyping(isField(document.activeElement)), 0);
+    document.addEventListener("focusin", on);
+    document.addEventListener("focusout", off);
+    return () => {
+      document.removeEventListener("focusin", on);
+      document.removeEventListener("focusout", off);
+    };
+  }, []);
+
+  const show = !!cta && below && !typing && !sheet;
+  const go = () => {
+    cta?.click();
+    // If the step didn't pass, bring the first field that needs attention into view.
+    window.setTimeout(() => {
+      const bad = document.querySelector<HTMLElement>('main [aria-invalid="true"]');
+      if (bad) {
+        bad.scrollIntoView({ block: "center", behavior: "smooth" });
+        bad.focus({ preventScroll: true });
+      }
+    }, 60);
+  };
+
+  return (
+    <>
+      <div
+        className={`fixed inset-x-0 bottom-0 z-30 flex flex-col gap-3 rounded-t-3xl bg-btn-primary px-4 pt-4 pb-[max(16px,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgb(47_39_34/0.18)] transition-transform duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] md:hidden ${
+          show ? "translate-y-0" : "translate-y-full"
+        }`}
+        aria-hidden={!show}
+      >
+        <button
+          type="button"
+          tabIndex={show ? 0 : -1}
+          onClick={() => setSheet(true)}
+          aria-haspopup="dialog"
+          className="-mx-2 flex items-center justify-between rounded-xl px-2 py-1 text-text-inverse transition-colors active:bg-[rgb(255_255_255/0.08)]"
+        >
+          <span className="flex items-center gap-1.5 font-body text-base">
+            Total · {count} {count === 1 ? "item" : "items"}
+            <Icon name="chevron-down-md" size={20} tint="#fffefc" className="rotate-180" />
+          </span>
+          <span className="font-heading text-2xl font-medium">{money(total)}</span>
+        </button>
+        <button
+          type="button"
+          tabIndex={show ? 0 : -1}
+          onClick={go}
+          className="flex min-h-14 items-center justify-center gap-2 rounded-pill bg-white px-6 font-heading text-lg text-text-primary transition-[background-color,transform] active:scale-[0.98] active:bg-[rgb(237_209_170)]"
+        >
+          <span className="truncate">{label}</span>
+          <Icon name="arrow-dark" size={24} />
+        </button>
+      </div>
+
+      <BottomSheet open={sheet} onClose={() => setSheet(false)} title="Your order">
+        <div className="flex flex-col gap-8 px-5 pt-5 pb-6">
+          <OrderItems items={items} />
+          <OrderTotals subtotal={subtotal} showHeader={false} />
+        </div>
+      </BottomSheet>
+    </>
+  );
+}
 
 // Figma "Checkout_01" to "Checkout_04" at 1920, 1201 (small desktop), 1200 (tablet) and 390.
 export function CheckoutView() {
@@ -366,6 +468,8 @@ export function CheckoutView() {
           {!review && <OrderItems items={items} />}
         </aside>
       </div>
+
+      {!processing && <MobileCheckoutBar items={items} subtotal={subtotal} total={total} count={count} />}
 
       {processing && (
         <ProcessingOverlay
