@@ -54,8 +54,8 @@ export function Hero() {
       </div>
 
       <div className="flex w-full flex-col gap-6 md:max-w-[563px] desk:order-1 desk:max-w-[680px] desk:min-w-0 desk:flex-1 desk:gap-8">
-        <div className="flex flex-col gap-2.5 desk:gap-4">
-          <p className="flex items-center gap-3 font-body text-[11px] whitespace-nowrap tracking-[1.2px] text-text-accent uppercase md:tracking-[2px] motion-safe:animate-[rise-in_700ms_cubic-bezier(0.16,1,0.3,1)_both] md:text-sm">
+        <div className="flex flex-col gap-2.5 max-md:items-center max-md:text-center desk:gap-4">
+          <p className="flex items-center justify-center gap-3 md:justify-start font-body text-[11px] whitespace-nowrap tracking-[1.2px] text-text-accent uppercase md:tracking-[2px] motion-safe:animate-[rise-in_700ms_cubic-bezier(0.16,1,0.3,1)_both] md:text-sm">
             <span aria-hidden="true" className="h-px w-8 bg-text-accent" />
             {hero.eyebrow}
           </p>
@@ -103,7 +103,7 @@ export function Hero() {
             </span>
             </span>
           </h1>
-          <p className="max-w-[480px] font-body text-lg leading-[1.55] font-light text-text-secondary md:text-xl">{hero.body}</p>
+          <p className="max-w-[480px] max-md:mx-auto font-body text-lg leading-[1.55] font-light text-text-secondary md:text-xl">{hero.body}</p>
         </div>
         <Button
           href={hero.cta.href}
