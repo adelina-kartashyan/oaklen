@@ -8,10 +8,10 @@ import { bag } from "@/lib/store";
 export function CheckoutBagLink() {
   const count = bag.use().reduce((n, i) => n + i.qty, 0);
   return (
-    <Link href="/bag" aria-label={`Back to shopping bag, ${count} items`} className="relative">
+    <Link href="/bag" aria-label={`Back to shopping bag, ${count} items`} className="relative inline-flex shrink-0">
       <Icon name="bag" size={32} />
       {count > 0 && (
-        <span className="absolute top-4 left-[18px] flex h-[19px] min-w-5 items-center justify-center rounded-2xl bg-btn-primary px-1.5 text-sm leading-none text-text-inverse">
+        <span className="absolute -top-0.5 -right-1 flex size-6 shrink-0 items-center justify-center rounded-full bg-btn-primary font-body text-[11px] leading-none font-semibold tracking-[-0.02em] text-text-inverse tabular-nums ring-2 ring-page">
           {count}
         </span>
       )}
