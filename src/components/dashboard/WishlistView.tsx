@@ -362,13 +362,13 @@ export function WishlistView() {
                     add(quick);
                     setQuick(null);
                   }}
-                  className="btn-liquid inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-btn-primary px-6 font-heading text-base text-text-inverse"
+                  className="btn-liquid inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-full bg-btn-primary px-6 font-heading text-base whitespace-nowrap text-text-inverse transition-colors duration-300 hover:bg-[#99743d] active:bg-[#2f2722] sm:flex-1"
                 >
                   <Icon name="wl-cart" size={24} tint="currentColor" />
                   Add to cart
                 </button>
               )}
-              <Link href={`/products/${quick.id}`} className={`${ghostBtn} h-12 flex-1`}>
+              <Link href={`/products/${quick.id}`} className={`${ghostBtn} min-h-12 shrink-0 whitespace-nowrap sm:flex-1`}>
                 View full details
               </Link>
             </div>
